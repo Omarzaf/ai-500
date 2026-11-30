@@ -12,8 +12,8 @@
     "check:source": "node internal/check-source-manifest.mjs"
   },
   "devDependencies": {
-    "@types/node": "^22.10.0",
-    "prettier": "^3.8.3",
+    "@types/node": "^22.20.7",
+    "prettier": "^3.10.1",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   },
