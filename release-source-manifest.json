@@ -17,7 +17,7 @@
     {
       "path": ".github/workflows/verify.yml",
       "bytes": 861,
-      "sha256": "7ef32dada764a3113fbdb2970e9e0d697edd991f72b4a3cbd0bc42ae3d518116"
+      "sha256": "4dfe3e404c0c284d71e8da62841b5bada56e913f771e361a957b536434a10e73"
     },
     {
       "path": ".gitignore",
