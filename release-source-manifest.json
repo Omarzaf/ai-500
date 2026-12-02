@@ -1011,13 +1011,13 @@
     },
     {
       "path": "package.json",
-      "bytes": 909,
-      "sha256": "ab2fc91067dca2c8f2ac3d8b7fdb6e193a2d057b8e52f52181d41d33bd729830"
+      "bytes": 910,
+      "sha256": "25cf5d6e3169a081924f0aa49ac8d6c409b3d14893f3e214981958c7112cb7e0"
     },
     {
       "path": "pnpm-lock.yaml",
-      "bytes": 10121,
-      "sha256": "7ce2c807f06c50133d7e79466ac8b1ac27ccddaa169f087f2e9c81d355c6b113"
+      "bytes": 10122,
+      "sha256": "6004cdf0d4e1455859c530bf08008338059da661991549600a42164c217edbe7"
     },
     {
       "path": "tsconfig.json",
